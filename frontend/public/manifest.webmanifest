@@ -1,0 +1,9 @@
+{
+  "name": "AeroVista — Airline Reservation System",
+  "short_name": "AeroVista",
+  "description": "Search flights, select seats, and manage bookings.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f0f5fb",
+  "theme_color": "#0a3d62"
+}
